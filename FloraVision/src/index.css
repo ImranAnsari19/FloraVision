@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "DM Serif Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-hand-patrick: "Patrick Hand", cursive;
+  --font-hand-architects: "Architects Daughter", cursive;
+  --font-hand-indie: "Indie Flower", cursive;
+  --color-primary: #0D1B0F;
+  --color-primary-light: #1A2B1F;
+  --color-primary-dark: #070E08;
+  --color-accent: #2A5A30;
+  --color-accent-light: #3D7A44;
+  --color-gold: #D4A843;
+  --color-gold-light: #F0C75E;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.7);
+  --color-text-muted: rgba(255, 255, 255, 0.5);
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-fade-in-up: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
